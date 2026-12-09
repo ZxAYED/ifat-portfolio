@@ -7,3 +7,8 @@ out/
 .sites-runtime/
 coverage/
 config.bat
+
+# Keep local environment overrides untracked
+/.env
+/.env.local
+/.env.production
